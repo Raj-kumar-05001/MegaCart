@@ -1,0 +1,5 @@
+.account-page-navigation { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; padding: 7px; border: 1px solid #e5ebe5; border-radius: 12px; background: white; }
+.account-page-navigation a { display: inline-flex; min-height: 40px; align-items: center; justify-content: center; gap: 8px; padding: 0 14px; border-radius: 8px; color: #66746b; font-size: 13px; font-weight: 650; text-decoration: none; transition: color .16s ease, background .16s ease; }
+.account-page-navigation a:hover { color: #064b38; background: #f1f6f2; }
+.account-page-navigation a.active { color: #064b38; background: #e7f0eb; }
+@media (max-width: 480px) { .account-page-navigation { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 3px; padding: 5px; } .account-page-navigation a { min-height: 42px; flex-direction: column; gap: 3px; padding: 5px 2px; font-size: 10px; } }
