@@ -1,0 +1,1 @@
+npm i express mongoose dotenv cors google-auth-library cloudinary multer nodemailer bcryptjs nodemon 

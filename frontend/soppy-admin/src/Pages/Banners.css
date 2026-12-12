@@ -1,0 +1,108 @@
+.banner-admin-page {
+  min-height: 100vh;
+  padding: 32px;
+  color: #172033;
+  background: #f5f7fb;
+}
+
+.banner-admin-header,
+.banner-list-heading,
+.banner-editor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.banner-admin-header { max-width: 1450px; margin: 0 auto 28px; }
+.banner-admin-kicker { color: #16845d; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.banner-admin-header h1 { margin: 7px 0 5px; font-size: clamp(25px, 3vw, 33px); letter-spacing: -.04em; }
+.banner-admin-header p, .banner-editor-heading p, .banner-list-heading p { margin: 0; color: #738092; font-size: 13px; }
+
+.banner-refresh-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  color: #475569;
+  background: white;
+  font-weight: 650;
+  cursor: pointer;
+}
+.banner-refresh-button:disabled { opacity: .6; cursor: wait; }
+.banner-spin { animation: banner-spin 1s linear infinite; }
+@keyframes banner-spin { to { transform: rotate(360deg); } }
+
+.banner-admin-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 390px) minmax(0, 1fr);
+  align-items: start;
+  gap: 23px;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+.banner-editor-card,
+.banner-list-section {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #edf0f5;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, .035);
+}
+
+.banner-editor-heading { justify-content: flex-start; margin-bottom: 20px; }
+.banner-editor-icon { display: grid; width: 42px; height: 42px; flex: 0 0 auto; place-items: center; border-radius: 12px; color: #0e7652; background: #e8f4ed; }
+.banner-editor-heading h2, .banner-list-heading h2 { margin: 0 0 5px; color: #172033; font-size: 18px; letter-spacing: -.02em; }
+.banner-cancel-edit { display: grid; width: 32px; height: 32px; margin-left: auto; place-items: center; border: 0; border-radius: 8px; color: #718096; background: #f1f5f9; cursor: pointer; }
+
+.banner-editor-form { display: flex; flex-direction: column; gap: 16px; }
+.banner-editor-form label { display: flex; flex-direction: column; gap: 8px; color: #344054; font-size: 13px; font-weight: 700; }
+.banner-editor-form input:not([type="file"]), .banner-editor-form textarea { width: 100%; padding: 11px 12px; border: 1px solid #dce3eb; border-radius: 8px; outline: none; color: #18211c; background: white; font: inherit; font-size: 13px; font-weight: 400; }
+.banner-editor-form textarea { resize: vertical; }
+.banner-editor-form input:focus, .banner-editor-form textarea:focus { border-color: #27a273; box-shadow: 0 0 0 3px rgba(39, 162, 115, .12); }
+.banner-editor-form input[type="file"] { width: 100%; padding: 11px; border: 1px dashed #cbd5e1; border-radius: 8px; color: #64748b; background: #f8fafc; font-size: 12px; }
+.banner-editor-form small { margin-top: -3px; color: #8b95a5; font-size: 11px; font-weight: 400; }
+.banner-optional-label { color: #8b95a5; font-size: 11px; font-weight: 500; }
+.banner-image-preview { width: 100%; max-height: 180px; border-radius: 9px; background: #f1f5f9; object-fit: cover; }
+.banner-admin-error { margin: 0; color: #c2413b; font-size: 13px; }
+.banner-save-button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 9px; color: white; background: #0c7652; font-weight: 700; cursor: pointer; transition: background .15s ease; }
+.banner-save-button:hover:not(:disabled) { background: #075b3f; }
+.banner-save-button:disabled { opacity: .65; cursor: wait; }
+
+.banner-list-heading { margin-bottom: 17px; }
+.banner-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.banner-list-card { min-width: 0; overflow: hidden; border: 1px solid #e7ecf1; border-radius: 12px; background: white; }
+.banner-list-image { position: relative; height: 150px; background: #eef2ef; }
+.banner-list-image img { width: 100%; height: 100%; object-fit: cover; }
+.banner-list-image span { position: absolute; top: 10px; left: 10px; padding: 5px 8px; border-radius: 6px; color: white; background: rgba(20, 33, 27, .72); font-size: 10px; font-weight: 700; }
+.banner-list-content { padding: 13px; }
+.banner-list-content h3 { overflow: hidden; margin: 0 0 6px; color: #172033; font-size: 15px; text-overflow: ellipsis; white-space: nowrap; }
+.banner-list-content p { display: -webkit-box; min-height: 36px; overflow: hidden; margin: 0 0 12px; color: #7c8797; font-size: 12px; line-height: 1.5; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.banner-list-actions { display: flex; gap: 8px; }
+.banner-list-actions button { display: inline-flex; min-height: 33px; align-items: center; gap: 6px; padding: 0 10px; border: 1px solid #e2e8f0; border-radius: 7px; color: #526073; background: white; font-size: 11px; font-weight: 700; cursor: pointer; }
+.banner-list-actions button:hover { border-color: #9ccdb5; color: #0c7652; }
+.banner-list-actions .banner-delete-action { color: #c2413b; }
+.banner-list-actions .banner-delete-action:hover { border-color: #f0b8b5; color: #a12e29; }
+.banner-list-empty { display: flex; min-height: 220px; flex-direction: column; align-items: center; justify-content: center; gap: 9px; border: 1px dashed #dbe2e9; border-radius: 11px; color: #8792a1; font-size: 13px; text-align: center; }
+.banner-list-empty strong { color: #344054; font-size: 14px; }
+
+@media (max-width: 1150px) {
+  .banner-admin-layout { grid-template-columns: minmax(280px, 340px) minmax(0, 1fr); }
+  .banner-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 800px) {
+  .banner-admin-page { padding: 22px 16px; }
+  .banner-admin-layout { grid-template-columns: 1fr; }
+  .banner-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .banner-admin-header { align-items: flex-start; }
+  .banner-refresh-button { min-height: 38px; padding: 0 10px; font-size: 12px; }
+  .banner-editor-card, .banner-list-section { padding: 16px; }
+  .banner-list { grid-template-columns: 1fr; }
+}

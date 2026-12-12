@@ -1,0 +1,53 @@
+.notifications-page {
+  max-width: 1050px;
+  margin: 0 auto;
+  color: #172033;
+}
+
+.notifications-header { margin: 4px 0 25px; }
+.notifications-kicker { color: #16845d; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.notifications-header h1 { margin: 7px 0 5px; font-size: clamp(25px, 3vw, 33px); letter-spacing: -.04em; }
+.notifications-header p, .notification-card-heading p { margin: 0; color: #738092; font-size: 13px; }
+
+.notification-card {
+  max-width: 690px;
+  padding: 25px;
+  border: 1px solid #edf0f5;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, .035);
+}
+
+.notification-card-heading { display: flex; align-items: center; gap: 13px; margin-bottom: 23px; }
+.notification-icon { display: grid; width: 43px; height: 43px; flex: 0 0 auto; place-items: center; border-radius: 12px; color: #0e7652; background: #e8f4ed; }
+.notification-card-heading h2 { margin: 0 0 5px; color: #172033; font-size: 18px; letter-spacing: -.02em; }
+
+.notification-form { display: flex; flex-direction: column; gap: 18px; }
+.notification-form label { display: flex; flex-direction: column; gap: 8px; color: #344054; font-size: 13px; font-weight: 700; }
+.notification-form input, .notification-form select, .notification-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  outline: none;
+  color: #18211c;
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 400;
+}
+.notification-form textarea { resize: vertical; line-height: 1.55; }
+.notification-form input:focus, .notification-form select:focus, .notification-form textarea:focus { border-color: #27a273; box-shadow: 0 0 0 3px rgba(39, 162, 115, .12); }
+.notification-form select:disabled { color: #8792a1; background: #f8fafc; }
+.notification-form small { margin-top: -2px; color: #8b95a5; font-size: 11px; font-weight: 400; }
+.notification-feedback { margin: 0; font-size: 13px; }
+.notification-error { color: #b42318; }
+.notification-success { color: #13734f; }
+.notification-send-button { display: inline-flex; min-height: 45px; align-items: center; justify-content: center; gap: 9px; border: 0; border-radius: 9px; color: #fff; background: #0c7652; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: background .15s ease; }
+.notification-send-button:hover:not(:disabled) { background: #075b3f; }
+.notification-send-button:disabled { opacity: .65; cursor: wait; }
+
+@media (max-width: 520px) {
+  .notification-card { padding: 18px; }
+  .notifications-header h1 { font-size: 25px; }
+}
