@@ -4,7 +4,7 @@ import { Bell, Send } from 'lucide-react'
 import DashboardLayout from '../Components/DashboardLayout'
 import './Notifications.css'
 
-const apiUrl = import.meta.env.VITE_API || 'http://localhost:4000'
+const apiUrl = import.meta.env.VITE_API
 
 const Notifications = () => {
   const [users, setUsers] = useState([])

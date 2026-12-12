@@ -4,7 +4,7 @@ import { ClipboardList, Mail, MapPin, Phone, RefreshCw, ShoppingBag } from "luci
 import DashboardLayout from "../Components/DashboardLayout";
 import "./Orders.css";
 
-const apiUrl = import.meta.env.VITE_API || "http://localhost:4000";
+const apiUrl = import.meta.env.VITE_API;
 
 const getFirstImage = (product) => {
   const firstImage = Array.isArray(product?.productImage) ? product.productImage[0] : null;

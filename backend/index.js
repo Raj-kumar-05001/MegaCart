@@ -7,7 +7,22 @@ const app = express();
 dotenv.config();
 
 app.use(express.json());
-app.use(cors());
+const allowedOrigins = (process.env.CORS_ORIGINS || "")
+  .split(",")
+  .map((origin) => origin.trim())
+  .filter(Boolean);
+
+app.use(cors({
+  origin: allowedOrigins.length
+    ? (origin, callback) => {
+        if (!origin || allowedOrigins.includes(origin)) {
+          callback(null, true);
+        } else {
+          callback(new Error("Origin not allowed by CORS"));
+        }
+      }
+    : true,
+}));
 connectDB();
 
 const PORT = process.env.PORT || 5000;

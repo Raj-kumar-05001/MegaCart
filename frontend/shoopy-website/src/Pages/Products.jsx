@@ -44,7 +44,7 @@ const Products = () => {
   const fetchProducts = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:4000/api/product/get-product",
+        `${import.meta.env.VITE_API}/api/product/get-product`,
         {
           headers: {
             Authorization: localStorage.getItem("token")
@@ -167,7 +167,7 @@ const Products = () => {
 
       // Create order in backend
       const res = await axios.post(
-        "http://localhost:4000/api/order/create-order",
+        `${import.meta.env.VITE_API}/api/order/create-order`,
         orderData,
         {
           headers: {
@@ -211,7 +211,7 @@ const Products = () => {
 
             // Verify payment in backend
             const verifyRes = await axios.post(
-              "http://localhost:4000/api/order/verify",
+              `${import.meta.env.VITE_API}/api/order/verify`,
               response,
               {
                 headers: {

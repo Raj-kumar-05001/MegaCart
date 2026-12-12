@@ -5,7 +5,7 @@ import { Link, useNavigate } from "react-router-dom";
 import AccountNavigation from "../Components/AccountNavigation";
 import "./CSS/Orders.css";
 
-const apiUrl = import.meta.env.VITE_API || "http://localhost:4000";
+const apiUrl = import.meta.env.VITE_API;
 
 const getFirstImage = (product) => {
   const image = Array.isArray(product?.productImage) ? product.productImage[0] : null;

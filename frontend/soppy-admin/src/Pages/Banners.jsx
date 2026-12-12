@@ -5,7 +5,7 @@ import DashboardLayout from "../Components/DashboardLayout";
 import "./Banners.css";
 
 const Banners = () => {
-  const apiUrl = import.meta.env.VITE_API || "http://localhost:4000";
+  const apiUrl = import.meta.env.VITE_API;
   const [banners, setBanners] = useState([]);
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");

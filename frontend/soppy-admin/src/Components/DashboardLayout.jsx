@@ -25,7 +25,7 @@ const DashboardLayout = ({ children }) => {
 //  const resetTimmer = async()=>{
 //   setTimmer(3000)
 // try {
-//   const res = await axios.get('http://localhost:4000/api/user/refresh',{
+//       const res = await axios.get(`${import.meta.env.VITE_API}/api/user/refresh`,{
 //     headers:{
 //       'Authorization':sessionStorage.getItem('token')
 //     }
@@ -65,7 +65,7 @@ const DashboardLayout = ({ children }) => {
 
   const handleLogout = async() => {
     try {
-      const res = await axios.get('http://localhost:4000/api/user/logout',{
+      const res = await axios.get(`${import.meta.env.VITE_API}/api/user/logout`,{
         headers:{
           'Authorization':localStorage.getItem('token')
         }

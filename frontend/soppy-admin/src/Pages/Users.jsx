@@ -11,7 +11,7 @@ const Users = () => {
   useEffect(() => {
     const fetchUsers = async () => {
       try {
-        const res = await axios.get('http://localhost:4000/api/user/get-all', {
+        const res = await axios.get(`${import.meta.env.VITE_API}/api/user/get-all`, {
           headers: {
             Authorization: sessionStorage.getItem('token')
           }

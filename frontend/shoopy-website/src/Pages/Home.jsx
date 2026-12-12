@@ -53,7 +53,7 @@ const Home = () => {
   useEffect(() => {
     const fetchBanners = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API || "http://localhost:4000";
+        const apiUrl = import.meta.env.VITE_API;
         const response = await axios.get(`${apiUrl}/api/banner`);
         if (Array.isArray(response.data.data) && response.data.data.length > 0) {
           setBanners(response.data.data);
@@ -70,7 +70,7 @@ const Home = () => {
   useEffect(() => {
     const fetchCategories = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API || "http://localhost:4000";
+        const apiUrl = import.meta.env.VITE_API;
         const response = await axios.get(`${apiUrl}/api/category/get-all`);
         const categoryData = response.data.data || response.data.categories || [];
         if (Array.isArray(categoryData)) setCategories(categoryData);
@@ -87,7 +87,7 @@ const Home = () => {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API || "http://localhost:4000";
+        const apiUrl = import.meta.env.VITE_API;
         const response = await axios.get(`${apiUrl}/api/product/get-product`, {
           headers: { Authorization: localStorage.getItem("token") || "" },
         });
